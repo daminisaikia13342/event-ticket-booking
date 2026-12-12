@@ -28,8 +28,5 @@ Suggested naming convention:
 
 ## AI Usage Disclosure
 
-ChatGPT was used as a development assistant for guidance, debugging, code suggestions, testing support and documentation.
-
-The developer reviewed and tested the suggestions before integrating them into the project.
-
+The `prompts/` directory contains documentation about AI assistance used during development. Full conversation transcripts are not currently included in this public repository.
 

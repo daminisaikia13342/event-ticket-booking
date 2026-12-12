@@ -88,7 +88,7 @@ event-ticket-booking/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/daminisaikia13342/event-ticket-booking.git
 cd event-ticket-booking
 ```
 

@@ -1,8 +1,6 @@
 # Event Ticket Booking System
 
-A full-stack Event Ticket Booking System built as part of the Incubyte Software Craftsperson Apprentice assessment.
-
-The application allows users to explore events, book tickets, view their bookings, and cancel reservations. Administrators can manage events, update ticket availability, and control event information.
+A full-stack Event Ticket Booking System developed using React, FastAPI, and SQLite. The platform allows users to explore events, book tickets, manage reservations, and cancel bookings. It also provides administrative features for managing events, ticket availability, and event information.
 
 ## Features
 
@@ -70,7 +68,6 @@ event-ticket-booking/
 │   ├── src/
 │   ├── public/
 │   └── package.json
-├── prompts/
 ├── screenshots/
 ├── reports/
 ├── .gitignore
@@ -85,7 +82,7 @@ event-ticket-booking/
 
 ## Setup and Installation
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/daminisaikia13342/event-ticket-booking.git
@@ -101,7 +98,7 @@ python -m venv .venv
 
 Activate the virtual environment.
 
-Windows PowerShell:
+**Windows PowerShell:**
 
 ```powershell
 .venv\Scripts\Activate.ps1
@@ -119,19 +116,15 @@ Create a `.env` file in the backend directory:
 SECRET_KEY=replace_with_a_secure_random_secret
 ```
 
-Start the backend:
+Start the backend server:
 
 ```bash
 uvicorn app.main:app --reload
 ```
 
-Backend API:
+**Backend API:** `http://127.0.0.1:8000`
 
-`http://127.0.0.1:8000`
-
-Swagger API documentation:
-
-`http://127.0.0.1:8000/docs`
+**Swagger API Documentation:** `http://127.0.0.1:8000/docs`
 
 ### 3. Frontend Setup
 
@@ -143,9 +136,7 @@ npm install
 npm run dev
 ```
 
-Frontend application:
-
-`http://localhost:5173`
+**Frontend Application:** `http://localhost:5173`
 
 ## API Endpoints
 
@@ -191,21 +182,6 @@ pytest --cov=app --cov-report=term-missing
 
 Application screenshots are available in the `screenshots/` directory.
 
-## My AI Usage
-
-AI tools were used as development assistance during this assessment.
-
-AI assistance included:
-- Understanding requirements and planning implementation.
-- Discussing application architecture and API design.
-- Debugging errors and interpreting test failures.
-- Reviewing code and improving implementation.
-- Assisting with documentation and testing workflows.
-
-I reviewed, tested, and integrated the generated suggestions into the application. I used the AI as a development assistant while remaining responsible for understanding the implementation and verifying the final functionality.
-
-AI chat histories are maintained in the `prompts/` directory as required by the assessment instructions.
-
 ## Security Notes
 
 - Passwords are hashed before storage.
@@ -216,8 +192,8 @@ AI chat histories are maintained in the `prompts/` directory as required by the 
 
 ## Author
 
-Damini Saikia
+**Damini Saikia**
 
 ## License
 
-Developed for the Incubyte Software Craftsperson Apprentice assessment.
+This project is available for educational and portfolio purposes.
